@@ -1,2 +1,2 @@
 # Lag-OVB
-We provided orinial code for simulation of lag OVB in different scenarios.
+We provide orinial code for simulation of lag OVB in different scenarios. Two equivalent algorithms are available here.
